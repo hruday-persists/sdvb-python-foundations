@@ -38,14 +38,8 @@ def load_passing_records(filepath: str, min_score: int) -> list:
         return [record for record in records if record["score"] >= min_score]
     except (FileNotFoundError, json.JSONDecodeError):
         return []
-# print(load_passing_records("scores.json", 60))
-# # [{'name': 'Rohit', 'score': 88}, {'name': 'Bumrah', 'score': 95}, {'name': 'Tilak', 'score': 60}]
-
-# print(load_passing_records("scores.json", 99))
-# # []
-
-# print(load_passing_records("missing.json", 60))
-# # []
-
-# print(load_passing_records("bad.json", 60))
-# # []
+if __name__ == "__main__":
+    print(load_passing_records("scores.json", 60))
+    print(load_passing_records("scores.json", 99))
+    print(load_passing_records("missing.json", 60))
+    print(load_passing_records("bad.json", 60))

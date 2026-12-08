@@ -14,7 +14,8 @@ def sum_category_sales(filepath: str, target_category: str) -> int:
         return total_amount
     except FileNotFoundError:
         return 0
-# print(sum_category_sales("sales.csv", "cricket"))    # 2900
-# print(sum_category_sales("sales.csv", "football"))   # 4200
-# print(sum_category_sales("sales.csv", "tennis"))     # 0
-# print(sum_category_sales("missing.csv", "cricket"))  # 0
+if __name__ == "__main__":
+    print(sum_category_sales("sales.csv", "cricket"))    # 2900
+    print(sum_category_sales("sales.csv", "football"))   # 4200
+    print(sum_category_sales("sales.csv", "tennis"))     # 0
+    print(sum_category_sales("missing.csv", "cricket"))  # 0
